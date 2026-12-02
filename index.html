@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Battle — the AI arena</title>
+  <meta name="description" content="A 2D fighting game where AIs learned to fight on their own through reinforcement learning. Watch them fight or challenge them.">
+  <meta property="og:title" content="Battle — the AI arena">
+  <meta property="og:description" content="AIs that learned to fight on their own. Challenge them in your browser.">
+  <meta property="og:image" content="og.png">
+  <meta name="theme-color" content="#0b0f18">
+  <link rel="icon" href="favicon.png">
+  <link rel="preload" href="assets/fonts/Cinzel.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="game" width="1280" height="720" aria-label="Fighting game"></canvas>
+  <div id="loading">
+    <div class="title">BATTLE</div>
+    <div class="sub">The AI arena</div>
+    <div class="track"><div id="load-bar"></div></div>
+    <div id="load-text">Loading…</div>
+  </div>
+  <div id="rotate">Turn your phone to landscape</div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

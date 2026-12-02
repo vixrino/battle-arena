@@ -1,0 +1,17 @@
+@font-face { font-family: "Cinzel"; src: url("assets/fonts/Cinzel.ttf") format("truetype"); font-weight: 400 900; font-display: block; }
+html, body { margin: 0; height: 100%; background: #05070d; overflow: hidden; }
+body { display: flex; align-items: center; justify-content: center; font-family: Cinzel, Georgia, serif; color: #e6e1d2;
+  touch-action: none; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+canvas { display: block; image-rendering: pixelated; box-shadow: 0 0 60px rgba(0, 0, 0, 0.8); }
+#loading { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+  background: radial-gradient(ellipse at center, #1a1424 0%, #05070d 70%); }
+#loading .title { font-size: clamp(48px, 10vw, 110px); font-weight: 700; color: #f0d796; letter-spacing: 0.04em; text-shadow: 4px 4px 0 #000; }
+#loading .sub { color: #cdaf69; letter-spacing: 0.2em; text-transform: uppercase; font-size: 14px; }
+#loading .track { width: min(420px, 70vw); height: 6px; border: 1px solid #6e552d; background: #0b0f18; margin-top: 18px; }
+#load-bar { width: 0; height: 100%; background: linear-gradient(90deg, #6e552d, #f0d796); transition: width 0.15s; }
+#load-text { font-size: 13px; color: #969182; }
+#rotate { display: none; }
+@media (pointer: coarse) and (orientation: portrait) {
+  #rotate { display: flex; position: fixed; inset: 0; align-items: center; justify-content: center; text-align: center; padding: 30px;
+    background: #05070d; color: #f0d796; font-size: 22px; z-index: 10; }
+}
